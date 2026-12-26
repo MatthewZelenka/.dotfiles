@@ -3,6 +3,7 @@
 {
   imports = [
     ./modules/editor/neovim.nix
+    ./modules/terminal/tmux.nix
   ];
 
   home.username = "matthew";
