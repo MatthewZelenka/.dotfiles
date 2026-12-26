@@ -12,6 +12,7 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
+    lockfile = vim.fn.expand("~/.dotfiles/config/nvim/lazy-lock.json"),
     spec = {
         { import = "plugins" },
     },
