@@ -1,17 +1,38 @@
-1. Apply your Nix configuration
+# Dotfiles
+
+Personal Arch Linux configuration managed with Nix Flakes and Home Manager.
+
+## Initial Setup
+
+### 1. Clone repository
+
+git clone <REPOSITORY_URL> ~/.dotfiles
+cd ~/.dotfiles
+
+### 2. Configure username
+
+Update the username in `flake.nix` and `home.nix`.
+
+### 3. Generate lockfile
 
 nix flake lock
 
-From your dotfiles directory:
-bash
+### 4. Apply configuration
 
-cd ~/dotfiles
+First-time installation:
 
-home-manager switch --flake .#YOUR_USERNAME
+nix run github:nix-community/home-manager -- switch --flake ~/.dotfiles#YOUR_USERNAME
 
-If you haven't installed the home-manager command yet, use:
-bash
+## Common Commands
 
-nix run github:nix-community/home-manager -- switch --flake .#YOUR_USERNAME
+### Apply configuration changes
 
+After modifying Nix files:
 
+home-manager switch --flake ~/.dotfiles#YOUR_USERNAME
+
+### Update Nix dependencies
+
+cd ~/.dotfiles
+nix flake update
+home-manager switch --flake ~/.dotfiles#YOUR_USERNAME
