@@ -4,6 +4,7 @@
   imports = [
     ./modules/editor/neovim.nix
     ./modules/terminal/tmux.nix
+    ./modules/dev-tools.nix
   ];
 
   home.username = "matthew";
