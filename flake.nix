@@ -27,5 +27,7 @@
             ./home.nix
           ];
         };
+
+      homeManagerModules.default = import ./home.nix;
     };
 }
