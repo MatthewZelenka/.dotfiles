@@ -17,4 +17,4 @@ fi
 # Install git
 sudo pacman -S --needed git
 
-echo "Git installed successfully"
+echo "Git installed successfully."
