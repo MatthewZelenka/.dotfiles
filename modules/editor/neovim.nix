@@ -12,6 +12,7 @@
     ripgrep
     fd
     unzip
+    tree-sitter
   ];
 
   xdg.configFile = {
