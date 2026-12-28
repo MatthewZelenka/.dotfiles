@@ -23,3 +23,6 @@ echo "Nix installed successfully."
 sudo systemctl enable --now nix-daemon.service
 
 echo "Nix daemon enabled successfully."
+
+# Enable commands and flakes
+grep -q '^experimental-features = .*flakes' /etc/nix/nix.conf || echo 'experimental-features = nix-command flakes' | sudo tee -a /etc/nix/nix.conf
