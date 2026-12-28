@@ -20,7 +20,7 @@ sudo pacman -S --needed nix
 echo "Nix installed successfully."
 
 # Enable and start Nix daemon
-sudo systemctl enable --now nix-daemon.service
+sudo systemctl enable --now nix-daemon.socket
 
 echo "Nix daemon enabled successfully."
 
